@@ -83,7 +83,6 @@ window.WEDDING_CONFIG = {
     { src: "assets/photos/photo-8.jpg", alt: "Ảnh cưới Bích Phương & Thiên Phước 8" },
     { src: "assets/photos/photo-9.jpg", alt: "Ảnh cưới Bích Phương & Thiên Phước 9" },
     { src: "assets/photos/photo-10.jpg", alt: "Ảnh cưới Bích Phương & Thiên Phước 10" },
-    { src: "assets/photos/photo-11.jpg", alt: "Ảnh cưới Bích Phương & Thiên Phước 11" },
     { src: "assets/photos/photo-12.jpg", alt: "Ảnh cưới Bích Phương & Thiên Phước 12" },
     { src: "assets/photos/photo-13.jpg", alt: "Ảnh cưới Bích Phương & Thiên Phước 13" },
     { src: "assets/photos/photo-14.jpg", alt: "Ảnh cưới Bích Phương & Thiên Phước 14" },
