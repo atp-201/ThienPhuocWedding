@@ -430,25 +430,77 @@
   }
 
   function setupScrollReveal() {
-    const nodes = document.querySelectorAll(".reveal");
+    const sections = document.querySelectorAll(".reveal");
+    const targets = [];
+
+    sections.forEach((section) => {
+      const items = [];
+      Array.from(section.children).forEach((child) => {
+        if (child.classList.contains("families-grid")) {
+          const cols = child.querySelectorAll(".family-col");
+          const divider = child.querySelector(".family-divider");
+          if (cols[0]) {
+            cols[0].classList.add("reveal-item--left");
+            items.push(cols[0]);
+          }
+          if (divider) items.push(divider);
+          if (cols[1]) {
+            cols[1].classList.add("reveal-item--right");
+            items.push(cols[1]);
+          }
+        } else if (
+          child.classList.contains("couple-showcase") ||
+          child.classList.contains("ceremony-time-block")
+        ) {
+          Array.from(child.children).forEach((sub) => items.push(sub));
+        } else if (child.classList.contains("schedule-stage")) {
+          const rows = child.querySelectorAll(".timeline-row");
+          if (rows.length > 0) {
+            rows.forEach((row, rIdx) => {
+              row.classList.add(rIdx % 2 === 0 ? "reveal-item--left" : "reveal-item--right");
+              items.push(row);
+            });
+          } else {
+            items.push(child);
+          }
+        } else {
+          items.push(child);
+        }
+      });
+
+      items.forEach((el, idx) => {
+        el.classList.add("reveal-item");
+        el.style.setProperty("--reveal-delay", `${Math.min(idx * 95, 380)}ms`);
+        targets.push(el);
+      });
+    });
+
     if (!("IntersectionObserver" in window)) {
-      nodes.forEach((el) => el.classList.add("is-visible"));
+      targets.forEach((el) => el.classList.add("is-visible"));
       return;
     }
 
     const observer = new IntersectionObserver(
       (entries) => {
+        let wave = 0;
         entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add("is-visible");
-            observer.unobserve(entry.target);
+          const el = entry.target;
+          if (entry.isIntersecting && entry.intersectionRatio >= 0.08) {
+            if (!el.classList.contains("is-visible")) {
+              el.style.setProperty("--reveal-delay", `${Math.min(wave * 110, 440)}ms`);
+              el.classList.add("is-visible");
+              wave++;
+            }
+          } else if (!entry.isIntersecting) {
+            el.style.setProperty("--reveal-delay", "0ms");
+            el.classList.remove("is-visible");
           }
         });
       },
-      { threshold: 0.1 }
+      { threshold: [0, 0.08] }
     );
 
-    nodes.forEach((el) => observer.observe(el));
+    targets.forEach((el) => observer.observe(el));
   }
 
   function openModal(id) {

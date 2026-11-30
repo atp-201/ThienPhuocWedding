@@ -429,14 +429,30 @@ a {
 }
 
 .reveal {
-  opacity: 0;
-  transform: translateY(24px);
-  transition: opacity 0.8s ease, transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+  opacity: 1;
+  transform: none;
 }
 
-.reveal.is-visible {
+.reveal-item {
+  opacity: 0;
+  transform: translate3d(0, 26px, 0);
+  transition:
+    opacity 0.72s ease var(--reveal-delay, 0ms),
+    transform 0.78s cubic-bezier(0.22, 1, 0.36, 1) var(--reveal-delay, 0ms);
+  will-change: opacity, transform;
+}
+
+.reveal-item--left {
+  transform: translate3d(-28px, 0, 0);
+}
+
+.reveal-item--right {
+  transform: translate3d(28px, 0, 0);
+}
+
+.reveal-item.is-visible {
   opacity: 1;
-  transform: translateY(0);
+  transform: translate3d(0, 0, 0);
 }
 
 .framed-heading {
@@ -1211,7 +1227,6 @@ a {
   max-width: 600px;
   max-height: 480px;
   overflow-y: auto;
-  overscroll-behavior: contain;
   padding-right: 6px;
   display: flex;
   flex-direction: column;
