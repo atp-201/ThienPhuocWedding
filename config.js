@@ -1,5 +1,5 @@
 window.WEDDING_CONFIG = {
-  pageTitle: "Thiệp cưới - Thiên Phước & Bích Phương (01/01/2027)",
+  pageTitle: "P_P WEDDING",
 
   couple: {
     groomShortName: "Thiên Phước",
