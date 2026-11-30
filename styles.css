@@ -1209,9 +1209,33 @@ a {
 .wish-feed {
   width: 100%;
   max-width: 600px;
+  max-height: 480px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding-right: 6px;
   display: flex;
   flex-direction: column;
   gap: 14px;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255, 190, 137, 0.5) rgba(255, 190, 137, 0.08);
+}
+
+.wish-feed::-webkit-scrollbar {
+  width: 6px;
+}
+
+.wish-feed::-webkit-scrollbar-track {
+  background: rgba(255, 190, 137, 0.08);
+  border-radius: 999px;
+}
+
+.wish-feed::-webkit-scrollbar-thumb {
+  background: rgba(255, 190, 137, 0.45);
+  border-radius: 999px;
+}
+
+.wish-feed::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 190, 137, 0.72);
 }
 
 .wish-card {

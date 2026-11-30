@@ -191,6 +191,7 @@
       img.src = m.src;
       img.alt = "";
       img.loading = "lazy";
+      img.decoding = "async";
       img.className = m.flip ? "parallax-motif parallax-motif--flip" : "parallax-motif";
       track.appendChild(img);
     });
@@ -343,7 +344,8 @@
       const img = document.createElement("img");
       img.src = photo.src;
       img.alt = photo.alt || `Ảnh cưới ${idx + 1}`;
-      img.loading = idx < 3 ? "eager" : "lazy";
+      img.loading = idx === 0 ? "eager" : "lazy";
+      img.decoding = "async";
       card.appendChild(img);
 
       card.addEventListener("click", () => {
