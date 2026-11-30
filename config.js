@@ -93,27 +93,11 @@ window.WEDDING_CONFIG = {
 
   googleSheetApiUrl: "https://script.google.com/macros/s/AKfycby61SNj-EfAVAi8kKkoCDPBwnrIUhOeHeEG5hk4U0OEwz44gnZelaxgs1140V3KHHNF/exec",
 
-  initialWishes: [
-    {
-      name: "Gia đình cô Lan",
-      message: "Chúc hai cháu trăm năm hạnh phúc, sớm sinh quý tử!",
-      time: "10:58:41 15/12/2026",
-    },
-    {
-      name: "Bạn của chú rể",
-      message: "Chúc mừng hai bạn về chung một nhà. Mong hai bạn luôn yêu thương nhau như ngày đầu!",
-      time: "10:58:41 11/12/2026",
-    },
-    {
-      name: "Anh Minh",
-      message: "Nhìn thiệp mà thấy ấm áp ghê. Chúc đám cưới thật trọn vẹn nhé!",
-      time: "10:58:41 02/12/2026",
-    },
-  ],
+  initialWishes: [  ],
 
   wishSuggestions: [
     "Chúc vợ chồng mới cưới luôn gặp may mắn, sức khỏe và thành công.",
-    "Chúc hai bạn luôn tràn ngập yêu thương và hạnh phúc trong suốt quãng đời còn lại.",
+    "Chúc hai bạn luôn tràn ngập yêu thương và hạnh phúc.",
     "Chúc hai bạn sớm có những thiên thần nhỏ làm cho mái nhà thêm rộn ràng.",
     "Mong rằng tình yêu của hai bạn là nguồn sức mạnh vượt qua mọi thử thách.",
     "Mong hai bạn xây dựng một mái ấm tràn đầy tiếng cười và niềm vui.",
