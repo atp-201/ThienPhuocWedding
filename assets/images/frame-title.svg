@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="60" viewBox="0 0 120 60" fill="none">
+  <path
+    d="M 16 2
+       H 104
+       A 10 10 0 0 1 114 12
+       A 4 4 0 0 0 118 16
+       V 44
+       A 4 4 0 0 0 114 48
+       A 10 10 0 0 1 104 58
+       H 16
+       A 10 10 0 0 1 6 48
+       A 4 4 0 0 0 2 44
+       V 16
+       A 4 4 0 0 0 6 12
+       A 10 10 0 0 1 16 2 Z"
+    stroke="#FFBE89"
+    stroke-width="2"
+    fill="none"
+    vector-effect="non-scaling-stroke"
+  />
+</svg>
