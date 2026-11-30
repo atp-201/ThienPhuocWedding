@@ -578,9 +578,9 @@
         }
 
         try {
-          const prev = JSON.parse(localStorage.getItem("thiep_longphung_rsvps") || "[]");
+          const prev = JSON.parse(localStorage.getItem("thiep_nhatrai_rsvps") || "[]");
           prev.unshift(record);
-          localStorage.setItem("thiep_longphung_rsvps", JSON.stringify(prev));
+          localStorage.setItem("thiep_nhatrai_rsvps", JSON.stringify(prev));
         } catch (_) {}
 
         if (submitBtn) {
@@ -605,7 +605,7 @@
   }
 
   function setupGuestbook() {
-    const STORAGE_KEY = "thiep_longphung_wishes_v1";
+    const STORAGE_KEY = "thiep_nhatrai_wishes_v1";
 
     const form = $("wishForm");
     const nameInput = $("wishNameInput");
